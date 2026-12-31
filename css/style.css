@@ -164,3 +164,18 @@ p{
     0 0 140px 120px rgb(146, 146, 146);
     }
 }
+header { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+.encabezado, .fotoperfil { position:static; overflow-wrap:anywhere; }
+.fotoperfil img { width: min(80px, 19vw); height:auto; }
+.titulo { padding-top:0; }
+.formulario { color:white; margin:0 auto; max-width:22rem; padding:0 12px; font:1rem/1.5 system-ui,sans-serif; }
+form { width:100%; }
+small { display:block; margin-bottom:1rem; }
+input { width:100%; box-sizing:border-box; padding:8px; margin:3px 0 8px; font:inherit; border-radius:6px; border:0; }
+input[type=submit] { cursor:pointer; font-weight:bold; }
+.titulo1 { font-family:inherit; width:calc(100% - 20px); padding:16px 8px; overflow-wrap:anywhere; }
+nav { text-align:center; padding-bottom:24px; }
+a { color:white; }
+:focus-visible { outline:3px solid #7ef; outline-offset:3px; }
+@media (max-width: 780px) { .contenedor { grid-template-columns:1fr; } }
+@media (prefers-reduced-motion: reduce) { .luminaire, .titulo1::before { animation:none; } }

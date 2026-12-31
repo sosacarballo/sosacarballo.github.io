@@ -6,46 +6,44 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>José Martinez Acceso CV</title>
     <link rel="stylesheet" type="text/css" href="css/style.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300&family=Ubuntu&display=swap" rel="stylesheet">
-   
+
 </head>
 <body>
-    
+
 
     <header>
         <div class="encabezado">Nombre:  José Martinez <br>
             Mail:     jose.martinez@gmail.com<br>
             Cel:      +54 9 11 456 854 159
         </div>
-        <div class="fotoperfil" ><img src="Image/FotoPerfil.jpg" alt="Foto de Perfil" height="80px"></div>
+        <div class="fotoperfil" ><img src="Image/FotoPerfil.jpg" alt="Foto de Perfil" height="80"></div>
     </header>
 
     <h2 class="titulo"> Curriculum</h2>
 
 
     <div class="formulario" id="idFormulario">
-    
-        <form id="myForm" method="post" action="https://sosacarballo.github.io/curriculum.html" > 
-            <label >Nombre</label> <br>
-            <input type="text" name="VarNombre" required placeholder="Ingrese su Nombre" required>  <br>
-            <label >Apellido</label> <br>
-            <input type="text" name="VarApellido"  placeholder="Ingrese su Apellido" required> <br>
-            <label >Empresa</label> <br>
-            <input type="text" name="VarEmpresa"  placeholder="Nombre de la empresa" required> <br> 
-            <label >Mail</label> <br>
-            <input type= "email" name="VarEmail" placeholder="Ingrese su email" required> <br>
+
+        <form id="myForm" method="get" autocomplete="off" action="curriculum.html" >
+            <small>Demostración con datos ficticios. El formulario no envía ni guarda tus datos.</small>
+            <label for="VarNombre">Nombre</label> <br>
+            <input type="text" id="VarNombre" placeholder="Ingrese su Nombre" required>  <br>
+            <label for="VarApellido">Apellido</label> <br>
+            <input type="text" id="VarApellido"  placeholder="Ingrese su Apellido" required> <br>
+            <label for="VarEmpresa">Empresa</label> <br>
+            <input type="text" id="VarEmpresa"  placeholder="Nombre de la empresa" required> <br>
+            <label for="VarEmail">Mail</label> <br>
+            <input type= "email" id="VarEmail" placeholder="Ingrese su email" required> <br>
             <input type= "submit" value="Ver CV">
         </form>
-        
-        
+
+
     </div>
-  
+
     <div class="card">
-        <h3 class="titulo1" onclick="MyFunction4()">Objetivos</h3>
+        <h3><button type="button" class="titulo1" aria-controls="idLista4" aria-expanded="true">Objetivos</button></h3>
         <ul id="idLista4">
-            <li>Busco aportar mis experiencias previas para simplificar y mejorar los procesos en mis trabajos, 
+            <li>Busco aportar mis experiencias previas para simplificar y mejorar los procesos en mis trabajos,
             aprendiendo de nuevas experiencias que me permitan asumir mayores desafíos a resolver.
             </li>
         </ul>
