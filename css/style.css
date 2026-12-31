@@ -179,3 +179,15 @@ a { color:white; }
 :focus-visible { outline:3px solid #7ef; outline-offset:3px; }
 @media (max-width: 780px) { .contenedor { grid-template-columns:1fr; } }
 @media (prefers-reduced-motion: reduce) { .luminaire, .titulo1::before { animation:none; } }
+
+.aviso-demo {
+    background: #111827;
+    color: #f1f5f9;
+    border-left: 4px solid #7ef;
+    padding: 12px 16px;
+    font: 0.95rem/1.5 system-ui, sans-serif;
+}
+.aviso-demo strong { display: block; color: #7ef; }
+header { padding: 12px; font: 1rem/1.5 system-ui, sans-serif; }
+.encabezado { min-width: 0; }
+.titulo { text-align: center; font: bold clamp(1.3rem, 4vw, 1.8rem)/1.25 system-ui, sans-serif; }
